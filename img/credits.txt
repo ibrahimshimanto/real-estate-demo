@@ -1,0 +1,17 @@
+Where the demo pictures come from
+
+WordPress photo library, CC0 (free to use, no credit needed). The buildings were cut out, some mirrored:
+sc-akash.webp  https://pd.w.org/2023/10/622652d0ae5539448.21298922.jpg
+sc-swarna.webp  https://pd.w.org/2026/09/426a983e1f2e6c39.97706936-rotated.jpg
+sc-neel.webp  https://pd.w.org/2025/08/9368af4beec4f252.13016671.jpeg
+sc-megh.webp  https://pd.w.org/2023/11/634654b35098a1c68.01242958-1536x2048.jpg
+sc-jora.webp  https://pd.w.org/2026/05/976a16b6d00944e4.35019928-1536x2048.jpg
+sc-jhinuk.webp  https://pd.w.org/2026/08/8166a910a8ce21667.56920025-rotated.jpeg
+sc-dighi.webp  https://pd.w.org/2026/08/4486a910d680a54b1.61194935.jpg
+sc-shishir.webp  https://pd.w.org/2026/12/3016b2b8b9dde20d1.50006509-rotated.jpeg
+sc-chhaya.webp  https://pd.w.org/2026/12/7936b104b10c862d2.00855132.jpg
+menu-press.webp  https://pd.w.org/2022/06/78162b196b9c28415.84688782.jpg
+menu-office.webp  https://pd.w.org/2026/06/916a1d4ce30cafd9.53839399.jpg
+
+Wikimedia Commons, CC BY-SA 4.0 (credit REQUIRED wherever it is shown publicly):
+menu-site.webp  "Workers of dhaka metro rail 2" by Wasiul Bahar, cropped. https://commons.wikimedia.org/wiki/File:Workers_of_dhaka_metro_rail_2.jpg  Licence: https://creativecommons.org/licenses/by-sa/4.0/
